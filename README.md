@@ -2,14 +2,17 @@
 
 Custom Claude skills built for **L&K Agency**, a global sports investment and deal-making agency operating across football club M&A, sponsorship, esports, and player management.
 
-These skills turn Claude into a domain-specific specialist for each business line, enabling professional-grade outputs without loading unnecessary context.
+This repository documents how L&K Agency separated club investment,
+sponsorship, and player operations into distinct AI-assisted workflows.
+The instructions support research and drafting; people review external
+communications and decisions. The examples describe design intent, not
+measured accuracy or professional credentials of an AI system.
 
 ## Skills
 
 ### 1. `deal-maker`
 **Club M&A & Investment Specialist**
 
-Operates at the level of a senior investment banker / VC executive in the sports sector.
 
 **Capabilities:**
 - Investor outreach messaging (email, WhatsApp, LinkedIn)
@@ -23,7 +26,6 @@ Operates at the level of a senior investment banker / VC executive in the sports
 ### 2. `sponsorship-outreach`
 **Sponsorship & Commercial Partnership Specialist**
 
-Operates at the level of a 30-year sports marketing executive.
 
 **Capabilities:**
 - Brand research and strategic fit analysis
@@ -37,7 +39,6 @@ Operates at the level of a 30-year sports marketing executive.
 ### 3. `player-agent`
 **FIFA Licensed Football Agent Specialist**
 
-Operates at the level of a veteran FIFA Licensed Agent with full regulatory compliance expertise.
 
 **Capabilities:**
 - Player recommendation messaging (WhatsApp / email to sporting directors)
@@ -49,19 +50,13 @@ Operates at the level of a veteran FIFA Licensed Agent with full regulatory comp
 - Service fee calculations under FIFA fee cap regulations
 - Minor protection rules and dual representation compliance
 
-## Installation
+## Skill definitions
 
-Each skill is available as a `.skill` file. Install by double-clicking or dragging into Claude.
+This repository contains source definitions, not packaged `.skill` downloads.
 
-| Skill | File |
-|-------|------|
-| Deal Maker | `deal-maker.skill` |
-| Sponsorship Outreach | `sponsorship-outreach.skill` |
-| Player Agent | `player-agent.skill` |
-
-## Usage
-
-Once installed, each skill activates automatically when you give a relevant task.
+- [Deal Maker](skills/deal-maker/SKILL.md)
+- [Sponsorship Outreach](skills/sponsorship-outreach/SKILL.md)
+- [Player Agent](skills/player-agent/SKILL.md)
 
 ## About L&K Agency
 
